@@ -1,0 +1,1 @@
+# all-language-translator-free-windows-translator
